@@ -2,7 +2,7 @@
 
 ## Overview
 
-UAC20-WEBSHELL is a web shell framework designed for authorized penetration testing and authorized security assessments only. This tool is intended for security professionals conducting authorized security testing on systems they own or have explicit written authorization to test.
+B4CKSTABBER-WEBSHELL is a web shell framework designed for authorized penetration testing and authorized security assessments only. This tool is intended for security professionals conducting authorized security testing on systems they own or have explicit written authorization to test.
 
 ---
 
@@ -10,11 +10,11 @@ UAC20-WEBSHELL is a web shell framework designed for authorized penetration test
 
 Security updates and vulnerability patches are provided for the following versions:
 
-| Version | Supported          | Notes                    |
-| ------- | ------------------ | ----------------------- |
-| Latest  | :white_check_mark: | Active development      |
-| 1.x     | :white_check_mark: | Stable release          |
-| < 1.0   | :x:                | No longer maintained    |
+| Version | Supported          | Notes                |
+| ------- | ------------------ | -------------------- |
+| Latest  | :white_check_mark: | Active development   |
+| 1.x     | :white_check_mark: | Stable release       |
+| < 1.0   | :x:                | No longer maintained |
 
 ---
 
@@ -22,7 +22,7 @@ Security updates and vulnerability patches are provided for the following versio
 
 ### **Important: DO NOT Disclose Vulnerabilities Publicly**
 
-If you discover a security vulnerability in UAC20-WEBSHELL:
+If you discover a security vulnerability in B4CKSTABBER-WEBSHELL:
 
 1. **DO NOT** open a public GitHub issue
 2. **DO NOT** post vulnerability details on social media or public forums
@@ -31,6 +31,7 @@ If you discover a security vulnerability in UAC20-WEBSHELL:
 ### Information to Include in Your Report
 
 Please provide:
+
 - Detailed description of the vulnerability
 - Steps to reproduce the issue
 - Potential impact and severity assessment
@@ -52,7 +53,7 @@ Please provide:
 
 ## Responsible Disclosure Guidelines
 
-UAC20-WEBSHELL follows responsible disclosure practices:
+B4CKSTABBER-WEBSHELL follows responsible disclosure practices:
 
 ### For Security Researchers:
 
@@ -79,20 +80,20 @@ UAC20-WEBSHELL follows responsible disclosure practices:
 This project is designed and intended for:
 
 - **Authorized Penetration Testing**
-  - Testing on systems you own and have complete authority over
-  - Testing with explicit written authorization from system owners
-  - Professional security assessments under contract
+    - Testing on systems you own and have complete authority over
+    - Testing with explicit written authorization from system owners
+    - Professional security assessments under contract
 
 - **Security Research**
-  - Academic and institutional security research
-  - Vulnerability analysis in controlled environments
-  - Defense mechanism development and testing
+    - Academic and institutional security research
+    - Vulnerability analysis in controlled environments
+    - Defense mechanism development and testing
 
 - **Educational Purposes**
-  - Learning about web shell techniques for defensive purposes
-  - Understanding attack vectors and detection methods
-  - Training authorized security professionals
-  - Capture The Flag (CTF) competitions and training exercises
+    - Learning about web shell techniques for defensive purposes
+    - Understanding attack vectors and detection methods
+    - Training authorized security professionals
+    - Capture The Flag (CTF) competitions and training exercises
 
 ---
 
@@ -101,21 +102,21 @@ This project is designed and intended for:
 This project is **NOT** intended for and **MUST NOT** be used for:
 
 - **Unauthorized Access**
-  - Accessing systems without explicit written authorization
-  - Gaining unauthorized shell access to systems you do not own
-  - Unauthorized network access or reconnaissance
+    - Accessing systems without explicit written authorization
+    - Gaining unauthorized shell access to systems you do not own
+    - Unauthorized network access or reconnaissance
 
 - **Malicious Activities**
-  - Data theft or exfiltration
-  - System destruction or sabotage
-  - Deployment for cybercriminal operations
-  - Extortion or blackmail
+    - Data theft or exfiltration
+    - System destruction or sabotage
+    - Deployment for cybercriminal operations
+    - Extortion or blackmail
 
 - **Illegal Activities**
-  - Any activities that violate local, national, or international laws
-  - Corporate espionage or trade secret theft
-  - Financial fraud or money laundering
-  - Interference with critical infrastructure
+    - Any activities that violate local, national, or international laws
+    - Corporate espionage or trade secret theft
+    - Financial fraud or money laundering
+    - Interference with critical infrastructure
 
 ---
 
@@ -123,9 +124,9 @@ This project is **NOT** intended for and **MUST NOT** be used for:
 
 ### **LIMITATION OF LIABILITY**
 
-UAC20-WEBSHELL is provided "as is" without warranty of any kind, either expressed or implied.
+B4CKSTABBER-WEBSHELL is provided "as is" without warranty of any kind, either expressed or implied.
 
-**The authors and maintainers of UAC20-WEBSHELL are NOT responsible for:**
+**The authors and maintainers of B4CKSTABBER-WEBSHELL are NOT responsible for:**
 
 1. Any damage, data loss, or system compromise caused by the use of this tool
 2. Misuse of this project for unauthorized or illegal purposes
@@ -134,12 +135,12 @@ UAC20-WEBSHELL is provided "as is" without warranty of any kind, either expresse
 
 ### **USER RESPONSIBILITY**
 
-**By downloading, installing, or using UAC20-WEBSHELL, you acknowledge and agree that:**
+**By downloading, installing, or using B4CKSTABBER-WEBSHELL, you acknowledge and agree that:**
 
 1. **You are solely responsible** for all activities and consequences of using this software
 2. **You will use this tool only on systems:**
-   - That you own and have complete authority over, OR
-   - That you have explicit written authorization to test from the system owner
+    - That you own and have complete authority over, OR
+    - That you have explicit written authorization to test from the system owner
 3. **You understand** that unauthorized access to computer systems is illegal
 4. **You will comply** with all applicable laws, regulations, and organizational policies
 5. **You hold harmless** the authors, maintainers, and contributors from any liability
@@ -159,7 +160,7 @@ The use of this project may be subject to local, national, and international law
 
 ### **AUTHORIZATION REQUIREMENT**
 
-Before using UAC20-WEBSHELL for any testing:
+Before using B4CKSTABBER-WEBSHELL for any testing:
 
 - **Obtain written authorization** from the system owner
 - **Document the scope** of authorized testing
@@ -170,7 +171,7 @@ Before using UAC20-WEBSHELL for any testing:
 
 ## Security Best Practices for Users
 
-### When Deploying UAC20-WEBSHELL:
+### When Deploying B4CKSTABBER-WEBSHELL:
 
 1. **Isolated Testing Environment**: Deploy only in isolated lab/test environments
 2. **Access Control**: Restrict access to authorized personnel only
@@ -193,6 +194,7 @@ Before using UAC20-WEBSHELL for any testing:
 ### Attribution Policy
 
 Security researchers who responsibly report vulnerabilities may be credited as follows:
+
 - In security advisories (with permission)
 - In release notes (with permission)
 - As contributors in the repository (upon request)

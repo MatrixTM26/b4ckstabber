@@ -38,11 +38,16 @@ SECUR1TY F1R5T
 
 ---
 
-## Credit
-
-- **Author:** [@MatrixTM26](https://github.com/MatrixTM26)
-- **License:** [AGPL-V3](./LICENSE)
-
----
-
-<p align="center">Copyright &copy;2023-2026 MatrixTM26 &middot; All Rights Reserved</p>
+<p align="center">
+    &copy;
+    Copyright 2023-2026 
+    <a href="https://github.com/matrixtm26">@MatrixTM26</a>
+    &nbsp;
+    &middot;
+    &nbsp;
+    All right reserved.
+    <br>
+    Licensed under
+    &nbsp;
+    <a href="./LICENSE">AGPL-V3</a>
+</p>
